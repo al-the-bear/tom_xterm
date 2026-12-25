@@ -80,3 +80,6 @@ example/lib/debug.dart
 coverage/
 
 example2/
+
+# Test run records (testkit, buildkit): never tracked.
+testlog/
