@@ -1,3 +1,10 @@
+## [4.0.0+tom.2]
+* Flutter 3.50: the library, its tests and the example import
+  `package:material_ui` / `package:cupertino_ui` instead of the SDK's
+  deprecated material and cupertino libraries; floors `sdk: ^3.14.0`,
+  `flutter: ">=3.50.0"`. `withOpacity` is `withValues`, the suggestion portal
+  uses `OverlayPortal(overlayLocation: OverlayChildLocation.rootOverlay)`.
+
 ## [4.0.0+tom.1]
 Fork of xterm 4.0.0 (al-the-bear/tom_xterm, branch `tom/4.0.0-no-equatable`):
 * Remove the unused `equatable` dependency: nothing imports it, and its
