@@ -48,7 +48,8 @@ class SuggestionPortal extends StatefulWidget {
 class _SuggestionPortalState extends State<SuggestionPortal> {
   @override
   Widget build(BuildContext context) {
-    return OverlayPortal.targetsRootOverlay(
+    return OverlayPortal(
+      overlayLocation: OverlayChildLocation.rootOverlay,
       controller: widget.controller,
       overlayChildBuilder: (context) {
         return SuggestionLayout(
@@ -106,12 +107,10 @@ class SuggestionLayout extends SingleChildRenderObjectWidget {
 class RenderCompletionLayout extends RenderShiftedBox {
   RenderCompletionLayout(
     super.child, {
-    required ValueListenable<Rect> cursorRect,
-    required EdgeInsets padding,
+    required this._cursorRect,
+    required this._padding,
     required EdgeInsets cursorMargin,
-  })  : _cursorRect = cursorRect,
-        _padding = padding,
-        _cursorPadding = cursorMargin;
+  })  : _cursorPadding = cursorMargin;
 
   ValueListenable<Rect> _cursorRect;
   ValueListenable<Rect> get cursorRect => _cursorRect;

@@ -1,11 +1,11 @@
 name: xterm
 description: xterm.dart is a fast and fully-featured terminal emulator for Flutter applications, with support for mobile and desktop platforms.
-version: 4.0.0+tom.1
+version: 4.0.0+tom.2
 homepage: https://github.com/TerminalStudio/xterm.dart
 
 environment:
-  sdk: ">=3.0.0 <4.0.0"
-  flutter: ">=3.19.0"
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
 
 dependencies:
   convert: ^3.0.0
@@ -13,6 +13,12 @@ dependencies:
   quiver: ^3.0.0
   flutter:
     sdk: flutter
+  # The Material library, outside the SDK since Flutter 3.50 (the SDK's
+  # package:flutter/material.dart is deprecated); the terminal view's menu,
+  # theme and text editing are its widgets.
+  material_ui: ^1.14.0
+  # Its Cupertino counterpart, for the terminal view's text selection controls.
+  cupertino_ui: ^1.1.8
   zmodem: ^0.0.6
 
 dev_dependencies:

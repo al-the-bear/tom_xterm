@@ -13,8 +13,6 @@ analyzer:
     - windows/**
     - macos/**
     - linux/**
-  plugins:
-    - dart_code_metrics
 
 dart_code_metrics:
   anti-patterns:

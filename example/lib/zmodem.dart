@@ -4,7 +4,7 @@ import 'dart:typed_data';
 
 import 'package:dartssh2/dartssh2.dart';
 import 'package:file_picker/file_picker.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:path/path.dart' as path;
 import 'package:xterm/xterm.dart';
 
@@ -165,7 +165,7 @@ class _MyHomePageState extends State<MyHomePage> {
       navigationBar: CupertinoNavigationBar(
         middle: Text(title),
         backgroundColor:
-            CupertinoTheme.of(context).barBackgroundColor.withOpacity(0.5),
+            CupertinoTheme.of(context).barBackgroundColor.withValues(alpha: 0.5),
       ),
       child: TerminalView(terminal),
     );
